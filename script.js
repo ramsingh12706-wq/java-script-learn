@@ -1,5 +1,5 @@
-console.log("deepak");
-a=34;
+  //console.log("deepak");
+ /*a=34;
 console.log( typeof a);
 c=-"34000.4575321";
 console.log( typeof c);
@@ -147,6 +147,7 @@ if (ag>18){
 else{
     console.log("you can not voating")
 }
+
 
 //eaise he hoga sab me jaise trafic light ya kahi bhe jaha par last me kuch ho jai ya kuch alag likhna ho to aap else ka use kar sakte ho
  //
@@ -377,5 +378,28 @@ console.log(msgg.trim().toUpperCase());
 
 ///  arrays is a collection of things or arrays is a collection of element 
 
-let arrays= ["ram","singh", "deepak", "singh"]
+ */  let arrays= ["ram","singh", "deepak", "singh"]
 arrays.push("deepak");
+
+let numbr= [ 1,2,3 ,4.5,6]
+console.log(numbr)
+
+//empty arrays
+let ary=[]
+ary.push("aman and sonam")
+console.log(ary.length)
+ary.push("deepak and sst all those avobe")
+console.log(ary.length)
+let frouts= ['mango','apple','banana','litchi']
+console.log(frouts)
+
+let students= ["ram",'deepak','raja','rambabu']
+console.log(students)
+
+let collages= ['deepak','deepu','dksingh','dinkar','study']
+console.log(collages);
+
+
+let start= ['january','july','march','august']
+let final= ['july','june','march','august']
+console.log(start)
