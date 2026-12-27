@@ -398,8 +398,33 @@ console.log(students)
 
 let collages= ['deepak','deepu','dksingh','dinkar','study']
 console.log(collages);
-
+// practic question 
 
 let start= ['january','july','march','august']
 let final= ['july','june','march','august']
 console.log(start)
+
+let lang= [ 'c', 'c++', 'html','javascript','python','java','c#','sql']
+console.log(lang)
+
+// arrays reference 
+// ye arrays ke andar ka element ko nahi check karta balki ous ke addresh ko compare karta hai our aap jante hai ke kisi bhe memory me do addresh same nahi ho sakate hai isliya [1]===[1] ya [1]==[1] ka answer false out put atta hai  example like 
+
+let arrays1= [1]
+let arrays2= [1]
+console.log(arrays1===arrays2)
+console.log(arrays1==arrays2)
+
+let arr= [1,2];
+let arrcopy= arr;
+console.log(arr)
+
+const dip=[1, 2, 3]
+console.log(dip)
+
+const value =8;
+console.log(value)
+
+let dipp= [ [ 1,2,3] ,[1,4,6,78] , [ 45.45]]
+console.log(dipp)
+
