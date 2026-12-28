@@ -428,3 +428,37 @@ console.log(value)
 let dipp= [ [ 1,2,3] ,[1,4,6,78] , [ 45.45]]
 console.log(dipp)
 
+let tic= [  ["x","null", "0"],   ["0", "x","null"],['null','0','x']];
+console.log(tic);
+
+
+// these are the first  question of given of arrays 
+let arry= [1,2,3,4,5,6,7,8];
+let num= 2;
+for(let i=0; i<=arry.length; i++){
+    if(arry[i]==num){
+        arry.splice(i,1);
+    }
+}
+console.log(arry)
+
+
+//question no 2 ka answer 
+
+let numb= 123456;
+let count=0;
+let copy= numb;
+while(copy>0){
+    count++;
+    copy= Math.floor (copy / 10);
+}
+console.log(count)
+
+let number= 12345;
+let add=0;
+let cop= number;
+while(cop>0) {
+ add+=copy%10;
+ copy=Math.floor(cop/10);
+}
+console.log(add);
